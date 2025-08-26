@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Koyana Singh | Frontend Developer</title>
+    <meta name="description"
+        content="Portfolio of Koyana Singh, Frontend Developer with 3 years of experience in React, Node.js, and scalable web apps." />
+
+    <!-- Open Graph / SEO -->
+    <meta property="og:title" content="Koyana Singh | Frontend Developer" />
+    <meta property="og:description"
+        content="Frontend Developer building scalable, responsive, and user-friendly web apps." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/profile.jpg" />
+    <meta name="theme-color" content="#0077ff" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/favicon.png" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Icons (optional, for skill badges you used) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" />
+
+    <!-- Scripts -->
+    <script defer src="assets/js/main.js"></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Koyana Singh",
+  "url": "https://yourdomain.com",
+  "sameAs": [
+    "https://github.com/KoyanaSingh",
+    "https://linkedin.com/in/koyana-singh"
+  ],
+  "jobTitle": "Frontend Developer",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "YourCompanyOrFreelance"
+  },
+  "knowsAbout": ["React", "Node.js", "WebSockets", "Performance Optimization"]
+}
+</script>
+
+</head>
+
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <header>
+        <nav class="navbar" aria-label="Primary Navigation">
+            <a class="logo" href="#home" aria-label="Koyana Home">
+                Koyana Singh
+            </a>
+
+            <ul id="primary-menu" class="nav-links" role="menubar">
+                <li role="none"><a role="menuitem" href="#about">About</a></li>
+                <li role="none"><a role="menuitem" href="#skills">Skills</a></li>
+                <li role="none"><a role="menuitem" href="#projects">Projects</a></li>
+                <li role="none"><a role="menuitem" href="#experience">Experience</a></li>
+                <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button> -->
+
+            <a class="btn-outline" href="resume/Koyana_Singh_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+            <button id="theme-toggle"></button>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- ===== HERO ===== -->
+        <section class="hero reveal" id="home" aria-labelledby="hero-title">
+            <div class="hero-content container">
+                <!-- Do NOT lazy-load LCP image -->
+                <img src="assets/images/profile.jpg" alt="Profile photo of Koyana Singh" class="profile-img" width="280"
+                    height="280" />
+
+                <h1 id="hero-title">Hi, I’m <span>Koyana Singh</span> 👋</h1>
+                <h2 class="subtitle">Frontend Developer | 3 Years Experience</h2>
+                <!-- <p>
+                    I’m a Frontend Developer focused on building responsive and scalable web applications.
+                    My main stack includes <strong>React, Node.js, HTML, CSS, JS</strong>, and real-time systems, with
+                    experience in delivering clean and efficient solutions.
+                </p> -->
+                <p>
+                    I specialize in building <strong>real-time, scalable applications</strong>
+                    with <strong>React, Node.js, and modern JavaScript</strong>.
+                    My work includes <strong>driver tracking dashboards, media optimization systems,
+                        and data-driven web apps</strong> that balance performance with great user experience.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="resume/Koyana_Singh_Resume.pdf" target="_blank" rel="noopener" class="btn-outline">Download
+                        Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section id="about" class="section reveal" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section-title">About Me</h2>
+                <p>
+                    I work as a full-time developer, with a focus on frontend engineering. I have
+                    hands-on experience in React, JavaScript, and Node.js, delivering scalable
+                    solutions for real-world use cases. My work includes real-time tracking apps,
+                    data-driven dashboards, and optimized media handling systems.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS ===== -->
+        <section id="skills" class="section reveal" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title" class="section-title">Skills</h2>
+                <p class="section-subtitle">Technologies I’ve worked with professionally and in projects</p>
+
+                <div class="skills-grid" role="list">
+                    <!-- Frontend -->
+                    <article class="skill-category" role="listitem" aria-labelledby="frontend-title">
+                        <h3 id="frontend-title">Frontend</h3>
+                        <ul>
+                            <li><i class="fab fa-react" aria-hidden="true"></i> React.js</li>
+                            <li><i class="fab fa-js" aria-hidden="true"></i> JavaScript (ES6+)</li>
+                            <li><i class="fab fa-html5" aria-hidden="true"></i> HTML5</li>
+                            <li><i class="fab fa-css3-alt" aria-hidden="true"></i> CSS3</li>
+                        </ul>
+                    </article>
+
+                    <!-- Backend -->
+                    <article class="skill-category" role="listitem" aria-labelledby="backend-title">
+                        <h3 id="backend-title">Backend</h3>
+                        <ul>
+                            <li><i class="fab fa-node-js" aria-hidden="true"></i> Node.js</li>
+                            <li><i class="fas fa-server" aria-hidden="true"></i> Express.js</li>
+                            <li><i class="fas fa-database" aria-hidden="true"></i> MongoDB</li>
+                        </ul>
+                    </article>
+
+                    <!-- Languages -->
+                    <article class="skill-category" role="listitem" aria-labelledby="languages-title">
+                        <h3 id="languages-title">Languages</h3>
+                        <ul>
+                            <li><i class="fab fa-java" aria-hidden="true"></i> Java</li>
+                            <li><i class="fas fa-code" aria-hidden="true"></i> C++</li>
+                        </ul>
+                    </article>
+
+                    <!-- Tools -->
+                    <article class="skill-category" role="listitem" aria-labelledby="tools-title">
+                        <h3 id="tools-title">Tools & Others</h3>
+                        <ul>
+                            <li><i class="fab fa-git-alt" aria-hidden="true"></i> Git & GitHub</li>
+                            <li><i class="fas fa-tasks" aria-hidden="true"></i> Agile / Scrum</li>
+                            <li><i class="fas fa-cloud" aria-hidden="true"></i> REST APIs</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS ===== -->
+        <section id="projects" class="section reveal" aria-labelledby="projects-title">
+            <h2 id="projects-title" class="section-title">Featured Projects</h2>
+            <article class="project-card">
+                <a class="project-media-link" href="https://github.com/KoyanaSingh/driver-tracker" target="_blank"
+                    rel="noopener">
+                    <figure class="project-media">
+                        <img src="assets/images/driver-tracker.png" alt="Driver Location Tracker" loading="lazy"
+                            width="640" height="360" />
+                    </figure>
+                </a>
+                <h3>Driver Location Tracker</h3>
+                <p>Real-time driver tracking (React, WebSockets, Google Maps). Implemented on-demand image caching and
+                    optimized socket flows.</p>
+                <div class="project-meta">
+                    <span class="tag">React</span>
+                    <span class="tag">WebSockets</span>
+                    <span class="tag">Maps</span>
+                    <a class="btn-sm" href="https://github.com/KoyanaSingh/driver-tracker" target="_blank"
+                        rel="noopener">Code</a>
+                    <a class="btn-sm btn-outline" href="projects/driver-tracker.html">Case Study</a>
+                </div>
+            </article>
+            <article class="project-card">
+                <a class="project-media-link" href="https://github.com/KoyanaSingh/image-optimization" target="_blank"
+                    rel="noopener">
+                    <figure class="project-media">
+                        <img src="assets/images/image-optimization.png" alt="Image Handling Optimization Project"
+                            loading="lazy" width="640" height="360" />
+                    </figure>
+                </a>
+                <h3>Image Handling Optimization</h3>
+                <p>
+                    Designed a lightweight strategy for on-demand image fetching, lazy loading, and caching.
+                    Optimized load times by <strong>40%</strong> in media-heavy applications.
+                </p>
+                <div class="project-meta">
+                    <span class="tag">React</span>
+                    <span class="tag">Caching</span>
+                    <span class="tag">Performance</span>
+                    <a class="btn-sm" href="https://github.com/KoyanaSingh/image-optimization" target="_blank"
+                        rel="noopener">Code</a>
+                    <a class="btn-sm btn-outline" href="projects/image-optimization.html">Case Study</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- ===== EXPERIENCE ===== -->
+        <section id="experience" class="section reveal bg-alt" aria-labelledby="experience-title">
+            <div class="container">
+                <h2 id="experience-title" class="section-title">Experience</h2>
+
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <h3>Frontend Developer</h3>
+                        <span class="timeline-range">Oct. 2022 – Present</span>
+                        <!-- <p>
+                            Developed real-time dashboards and tracking systems using React and WebSockets.
+                            Improved performance by implementing optimized image loading strategies.
+                        </p> -->
+                        <p>
+                            Led the frontend development of real-time dashboards and tracking systems using
+                            <strong>React, WebSockets, and Node.js</strong>.
+                            Collaborated with backend teams to optimize APIs and reduced app load time by
+                            <strong>35%</strong> through caching and lazy loading.
+                        </p>
+                    </li>
+
+                    </li>
+
+                    <li class="timeline-item">
+                        <h3>Web Developer Intern</h3>
+                        <span class="timeline-range">Aug. 2022 - Oct. 2022</span>
+                        <p>
+                            Assisted in building responsive websites and internal tools. Gained
+                            hands-on experience in JavaScript, APIs, and UI development.
+                        </p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===== ACHIEVEMENTS ===== -->
+        <section id="achievements" class="section reveal bg-alt" aria-labelledby="achievements-title">
+            <div class="container">
+                <h2 id="achievements-title" class="section-title">Achievements</h2>
+                <ul class="achievements-list">
+                    <li>🏆 Built a live tracking dashboard used by 5,000+ daily users.</li>
+                    <li>🚀 Reduced app load times by 35% with optimized asset handling.</li>
+                    <li>🎓 Certified in Advanced React & Node.js (2023).</li>
+                    <li>🛠 Contributed to designing scalable frontend architecture, improving maintainability and
+                        reusability.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section id="contact" class="section reveal" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section-title">Contact</h2>
+                <p>Let’s build something together 🚀</p>
+                <a href="mailto:koyana.singh16@gmail.com" class="btn">Get In Touch</a>
+                <!-- <div class="contact-links">
+  <a href="mailto:koyana.singh16@gmail.com" class="btn">Get In Touch</a> -->
+                <a href="https://github.com/KoyanaSingh" class="btn-outline" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/koyana-singh" class="btn-outline" target="_blank">LinkedIn</a>
+            </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Koyana Singh. Built with ❤️ and clean code.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
